@@ -5,6 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/abnsrishik"><img src="https://img.shields.io/badge/GitHub-A21517?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/abnsrishik"><img src="https://img.shields.io/badge/LinkedIn-A21517?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rishikcr72401@gmail.com"><img src="https://img.shields.io/badge/Email-A21517?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -55,32 +56,30 @@ me = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/abnsrishik/AIS-OS">AIS-OS</a></h3>
-      <sub><b>personal AI operating system</b></sub>
-      <p>A structured workspace for learning, research, project execution, and building AI-powered workflows.</p>
-      <p><code>AI</code> <code>Automation</code> <code>Claude Code</code></p>
-      <a href="https://github.com/abnsrishik/AIS-OS"><img src="https://img.shields.io/badge/view%20project-A21517?style=for-the-badge" alt="View AIS-OS" /></a>
+      <h3>🛡️ AgentShield</h3>
+      <sub><b>AI agent security and governance</b></sub>
+      <p>A project focused on making AI agents safer to deploy through guardrails, approvals, and observable workflows.</p>
+      <p><code>AI Agents</code> <code>Security</code> <code>Python</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>⏱️ <a href="https://github.com/abnsrishik/pixel-pomodoro">Pixel Pomodoro</a></h3>
-      <sub><b>pixel-art desktop productivity timer</b></sub>
-      <p>A focused Pomodoro timer packaged as a cross-platform desktop app, with a small companion plugin for Omarchy.</p>
-      <p><code>Electron</code> <code>JavaScript</code> <code>Desktop Apps</code></p>
-      <a href="https://github.com/abnsrishik/pixel-pomodoro"><img src="https://img.shields.io/badge/view%20project-A21517?style=for-the-badge" alt="View Pixel Pomodoro" /></a>
+      <h3>🧪 AssignEval</h3>
+      <sub><b>evaluation for AI assignments</b></sub>
+      <p>An evaluation project for testing the quality, correctness, and reliability of AI-generated assignment outputs.</p>
+      <p><code>AI Evaluation</code> <code>Python</code> <code>Automation</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⌨️ <a href="https://github.com/abnsrishik/Type-writter">Typewriter</a></h3>
-      <sub><b>pixel-art Markdown checklist app</b></sub>
-      <p>A lightweight desktop writing and checklist tool designed around a playful pixel-art interface.</p>
-      <p><code>Electron</code> <code>JavaScript</code> <code>Markdown</code></p>
+      <h3>📚 End-to-End RAG</h3>
+      <sub><b>retrieval-augmented generation pipeline</b></sub>
+      <p>A complete RAG workflow covering document ingestion, chunking, embeddings, retrieval, and grounded answer generation.</p>
+      <p><code>RAG</code> <code>LLMs</code> <code>Vector Search</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/abnsrishik/dsa">DSA</a></h3>
-      <sub><b>data structures and algorithms practice</b></sub>
-      <p>A hands-on learning repository for strengthening problem-solving fundamentals one solution at a time.</p>
-      <p><code>Python</code> <code>DSA</code> <code>Problem Solving</code></p>
+      <h3>📣 LinkedIn Autoposter</h3>
+      <sub><b>content publishing automation</b></sub>
+      <p>An automation tool for preparing and publishing LinkedIn content more consistently.</p>
+      <p><code>Automation</code> <code>LinkedIn</code> <code>APIs</code></p>
     </td>
   </tr>
 </table>
